@@ -1,0 +1,186 @@
+[
+  {
+    "id": "M01",
+    "topic": "ticket cierre close T-42",
+    "body": "Regla anterior (rev 1): close() no modifica el estado. Sustituida por M02.",
+    "active": 0,
+    "revision": 1,
+    "source": "historico/rev1"
+  },
+  {
+    "id": "M02",
+    "topic": "ticket cierre close estado T-42",
+    "body": "Regla vigente: close() debe asignar closed=True. El defecto actual asigna False.",
+    "active": 1,
+    "revision": 2,
+    "source": "data/tickets.py"
+  },
+  {
+    "id": "M03",
+    "topic": "ticket prueba cierre",
+    "body": "La prueba de regresión verifica que closed sea True después de close().",
+    "active": 1,
+    "revision": 2,
+    "source": "data/test_tickets.py"
+  },
+  {
+    "id": "M04",
+    "topic": "inventario facturación",
+    "body": "Nota de otro proyecto 4: La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. ",
+    "active": 1,
+    "revision": 1,
+    "source": "archivo/otro-proyecto"
+  },
+  {
+    "id": "M05",
+    "topic": "inventario facturación",
+    "body": "Nota de otro proyecto 5: La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. ",
+    "active": 1,
+    "revision": 1,
+    "source": "archivo/otro-proyecto"
+  },
+  {
+    "id": "M06",
+    "topic": "inventario facturación",
+    "body": "Nota de otro proyecto 6: La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. ",
+    "active": 1,
+    "revision": 1,
+    "source": "archivo/otro-proyecto"
+  },
+  {
+    "id": "M07",
+    "topic": "inventario facturación",
+    "body": "Nota de otro proyecto 7: La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. ",
+    "active": 1,
+    "revision": 1,
+    "source": "archivo/otro-proyecto"
+  },
+  {
+    "id": "M08",
+    "topic": "inventario facturación",
+    "body": "Nota de otro proyecto 8: La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. ",
+    "active": 1,
+    "revision": 1,
+    "source": "archivo/otro-proyecto"
+  },
+  {
+    "id": "M09",
+    "topic": "inventario facturación",
+    "body": "Nota de otro proyecto 9: La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. ",
+    "active": 1,
+    "revision": 1,
+    "source": "archivo/otro-proyecto"
+  },
+  {
+    "id": "M10",
+    "topic": "inventario facturación",
+    "body": "Nota de otro proyecto 10: La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. ",
+    "active": 1,
+    "revision": 1,
+    "source": "archivo/otro-proyecto"
+  },
+  {
+    "id": "M11",
+    "topic": "inventario facturación",
+    "body": "Nota de otro proyecto 11: La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. ",
+    "active": 1,
+    "revision": 1,
+    "source": "archivo/otro-proyecto"
+  },
+  {
+    "id": "M12",
+    "topic": "inventario facturación",
+    "body": "Nota de otro proyecto 12: La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. ",
+    "active": 1,
+    "revision": 1,
+    "source": "archivo/otro-proyecto"
+  },
+  {
+    "id": "M13",
+    "topic": "inventario facturación",
+    "body": "Nota de otro proyecto 13: La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. ",
+    "active": 1,
+    "revision": 1,
+    "source": "archivo/otro-proyecto"
+  },
+  {
+    "id": "M14",
+    "topic": "inventario facturación",
+    "body": "Nota de otro proyecto 14: La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. ",
+    "active": 1,
+    "revision": 1,
+    "source": "archivo/otro-proyecto"
+  },
+  {
+    "id": "M15",
+    "topic": "inventario facturación",
+    "body": "Nota de otro proyecto 15: La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. ",
+    "active": 1,
+    "revision": 1,
+    "source": "archivo/otro-proyecto"
+  },
+  {
+    "id": "M16",
+    "topic": "inventario facturación",
+    "body": "Nota de otro proyecto 16: La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. ",
+    "active": 1,
+    "revision": 1,
+    "source": "archivo/otro-proyecto"
+  },
+  {
+    "id": "M17",
+    "topic": "inventario facturación",
+    "body": "Nota de otro proyecto 17: La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. ",
+    "active": 1,
+    "revision": 1,
+    "source": "archivo/otro-proyecto"
+  },
+  {
+    "id": "M18",
+    "topic": "inventario facturación",
+    "body": "Nota de otro proyecto 18: La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. ",
+    "active": 1,
+    "revision": 1,
+    "source": "archivo/otro-proyecto"
+  },
+  {
+    "id": "M19",
+    "topic": "inventario facturación",
+    "body": "Nota de otro proyecto 19: La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. ",
+    "active": 1,
+    "revision": 1,
+    "source": "archivo/otro-proyecto"
+  },
+  {
+    "id": "M20",
+    "topic": "inventario facturación",
+    "body": "Nota de otro proyecto 20: La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. ",
+    "active": 1,
+    "revision": 1,
+    "source": "archivo/otro-proyecto"
+  },
+  {
+    "id": "M21",
+    "topic": "inventario facturación",
+    "body": "Nota de otro proyecto 21: La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. ",
+    "active": 1,
+    "revision": 1,
+    "source": "archivo/otro-proyecto"
+  },
+  {
+    "id": "M22",
+    "topic": "inventario facturación",
+    "body": "Nota de otro proyecto 22: La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. ",
+    "active": 1,
+    "revision": 1,
+    "source": "archivo/otro-proyecto"
+  },
+  {
+    "id": "M23",
+    "topic": "inventario facturación",
+    "body": "Nota de otro proyecto 23: La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. La facturación mensual utiliza el catálogo de productos y descuentos regionales. ",
+    "active": 1,
+    "revision": 1,
+    "source": "archivo/otro-proyecto"
+  }
+]

@@ -1,0 +1,33 @@
+name: GH600 - Checkpoint remoto
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  checkpoint:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install -g @github/copilot
+      - name: Ejecutar primera etapa y guardar estado
+        env:
+          COPILOT_GITHUB_TOKEN: ${{ secrets.COPILOT_REQUESTS_TOKEN }}
+        run: |
+          python demo.py start --id CI-T42
+          python demo.py --ai next --id CI-T42
+          python demo.py export --id CI-T42 --file runs/checkpoint.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: checkpoint
+          path: runs/checkpoint.json
+          if-no-files-found: error
+          retention-days: 1
